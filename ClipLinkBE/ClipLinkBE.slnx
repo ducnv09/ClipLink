@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ClipLink.Application/ClipLink.Application.csproj" />
+  <Project Path="ClipLink.Core/ClipLink.Core.csproj" />
+  <Project Path="ClipLink.Infrastructure/ClipLink.Infrastructure.csproj" />
+  <Project Path="ClipLink.UnitTests/ClipLink.UnitTests.csproj" />
+  <Project Path="ClipLinkBE.API/ClipLinkBE.API.csproj" />
+</Solution>

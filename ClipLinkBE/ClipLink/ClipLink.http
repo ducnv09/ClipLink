@@ -1,0 +1,6 @@
+@ClipLink_HostAddress = http://localhost:5100
+
+GET {{ClipLink_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
